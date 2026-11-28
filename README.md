@@ -4,7 +4,7 @@
 TaskCLI (pronounced as task-c-l-i) is a todo app made in C++ as a passion project.
 
 ## Demo
-![Demo of app](./repo-assets/demo.svg)
+![Demo of app](./repo-assets/demo.cast.svg)
 the demo was recorded with [asciinema](https://asciinema.org) and converted to svg with [termsvg](https://github.com/MrMarble/termsvg/)
 
 ## Commands
